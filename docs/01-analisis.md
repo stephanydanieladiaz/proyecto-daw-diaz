@@ -92,7 +92,7 @@ Para dar respuesta a las necesidades del sector, se han valorado tres posibles a
 | RF-04 | El formulario de subida permitirá adjuntar imágenes, título, etiquetas y la paleta de colores asociada al proyecto| funcional | Rellenando el formulario de prueba y comprobando que el proyecto aparece publicado con sus datos corrector.|
 | RNF-01 | La aplicación web debe cargar la página principal en menos de 3 segundos. | no funcional | Medición mediante las Herramientas de Desarrollador de Google Lighthouse.|
 |RNF-02 | La interfaz debe ofrecer soporte adaptativo (responsive design) para dispositivos móviles, tablets y escritorios| no funcional | Pruebas manuales de redimensionado de pantalla y visualización en dispositivos reales o emulador.|
-| REST-01 | El proyecto debe entregarse y desplegarse de manera funcional antes del 31 de marzo del 2027 | restricción | Verificando la fecha de entrega y el enlace de despliegue activo en Vercel/Netlify |
+| REST-01 | El proyecto debe tener una versión mínima funcional antes del 31 de marzo del 2027 y entregarse el 7 de mayo del 2027 (H3) | restricción | Verificando la fecha de entrega y el enlace de despliegue activo en Vercel/Netlify |
 |REST-2 | El desarrollo debe realizarse utilizando control de versiones con Git y flujos de trabajo mediante Pull Request| restricción | Comprobando el historial de commits y los PRs aprobados en el repositorio de GitHub.|
 
 ### Matriz de trazabilidad
@@ -129,15 +129,15 @@ El proyecto se desarrolla de manera individual (responsable: Stephany Díaz) con
 
 | # | Fase | Desde | Hasta | Entrega | Responsable |
 |---|---|---|---|---|---|
-| 1 | Análisis del sector y estado del arte | — | 2026-11-26 | H1 | Stephany Díaz |
-| 2 | Diseño UI/UX, guía de estilos y prototipo en Figma | 2026-11-27 | 2027-01-21 | H2 | Stephany Díaz |
-| 3 | Estructura de datos (JSON/LocalStorage) y arquitectura | 2027-01-22 | 2027-02-05 | — | Stephany Díaz |
-| 4 | Maquetación responsive (HTML5 + Tailwind CSS) | 2027-02-06 | 2027-02-20 | H3 | Stephany Díaz |
-| 5 | Feed, filtros por etiqueta y color, colecciones | 2027-02-21 | 2027-03-10 | — | Stephany Díaz |
-| 6 | Pruebas y accesibilidad (Lighthouse, responsive) | 2027-03-11 | 2027-03-20 | — | Stephany Díaz |
-| 7 | Despliegue en Vercel/Netlify y memoria | 2027-03-21 | 2027-03-31 | Entrega final | Stephany Díaz |
+| 1 | Análisis y documentación inicial | 2026-11-06 | 2026-11-26 | H1 | Stephany Díaz |
+| 2 | Diseño | 2026-11-26 | 2026-12-10 | Revisión del tutor el 10-dic | Stephany Díaz |
+| 3 | Planificación | 2026-12-10 | 2027-01-21 | H2 | Stephany Díaz |
+| 4 | Implementación | 2027-01-21 | 2027-03-31 | Versión mínima funcional | Stephany Díaz |
+| 5 | Pruebas | 2027-04-01 | 2027-04-23 | — | Stephany Díaz |
+| 6 | Despliegue | 2027-04-26 | 2027-05-07 | — | Stephany Díaz |
+| 7 | Seguimiento, control y cierre | 2027-02-11 | 2027-06-18 | H3 (7-may) y memoria | Stephany Díaz |
 
-Las fechas de H1, de H2 y de la entrega final salen de la planificación del módulo. La fecha exacta de H3 la fija el profesor: queda pendiente hasta que la comunique.
+H3 es el 7-may-2027 y la defensa final se cierra el 18-jun-2027, según `fases-del-proyecto.md` del repositorio del curso.
 
 ## 8. Glosario
 
