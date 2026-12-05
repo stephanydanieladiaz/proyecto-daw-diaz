@@ -1,3 +1,9 @@
+# 02 · Diseño de mi proyecto (RA2)
+
+> **Plantilla.** Se entrega con **H2, el 21-ene-2027**. Apartados **1 a 4** y el **contexto** del 8: semana del 26-nov al 3-dic. El resto (5 a 9): semana del 3 al 10-dic.
+> Cómo se hace: guía **H2-A** y **H2-B** del repositorio del curso. Borra los bloques «Guía» al rellenar.
+> Tu repositorio es público: no escribas claves ni datos personales.
+
 ## 1. Información recopilada (CE 2a)
 
 | Tema | Qué he averiguado | Enlace | Fecha de acceso | Estado (`leído` / `sin leer`) |
