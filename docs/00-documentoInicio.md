@@ -21,14 +21,12 @@ Plataforma web de inspiración visual y portafolios interactivos orientada a dis
 
 ## 3. Qué quiero hacer
 
-**Kreato** es una aplicación web pensada para que la comunidad creativa visual pueda subir, mostrar y descubrir proyectos profesionales. La plataforma permite a cada creador publicar su trabajo mostrando no solo el resultado final en alta resolución, sino también el desglose del proceso (bocetos y paleta de colores utilizada). Los usuarios pueden explorar un feed dinámico, aplicar filtros por categoría, disciplina o por busqueda de colores, guardar proyectos en colecciones de inspiración y visitar los perfiles individuales de otros creadores. Se utilizará a través del navegador web o en el escritorio.
+**Kreato** es una aplicación web pensada para que la comunidad creativa visual pueda subir, mostrar y descubrir proyectos profesionales. La plataforma permite a cada creador publicar su trabajo mostrando no solo el resultado final en alta resolución, sino también el desglose del proceso (bocetos y paleta de colores utilizada). Los usuarios pueden explorar un feed dinámico, aplicar filtros por categoría, disciplina o por búsqueda de colores, guardar proyectos en colecciones de inspiración y visitar los perfiles individuales de otros creadores. Se utilizará a través del navegador web o en el escritorio.
 
 ## 4. Qué problema o necesidad resuelve
 
-*¿Qué necesidad real del sector o de un colectivo cubre? ¿Cómo lo sabes (la has visto, hablaste con alguien, hay datos)? Anótalo, se desarrolla en `01-analisis.md`.*
-
 - 1. Falta de auditoría y atribución: En plataformas como Pinterest, el contenido tiende a resubirse de forma anónima o sin acreditar al creador original. Kreato implementará un sistema de verificación de autoría para garantizar el reconocimiento del trabajo
-- 2. Aislamiento en la comunidad: Se incluye un módulo de comunidad interactivo para resolver dudad entre los usuarios.
+- 2. Aislamiento en la comunidad: Se incluye un módulo de comunidad interactivo para resolver dudas entre los usuarios.
 - 3. Búsqueda cromática: Resuelve la dificultad de encontrar referentes por armonía cromática mediante un motor de búsqueda por paleta de colores.
 
 *Como usuario concurrente de Pinterest estoy al tanto del primer punto, la cantidad de publicaciones repetidas que he visto son una locura, no se sabe quién es el autor original, ya que en la mayoría de los casos las personas no acreditan al autor.*
